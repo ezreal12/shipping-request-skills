@@ -1,0 +1,23 @@
+# local / OS
+.DS_Store
+Thumbs.db
+
+# environment
+.env
+.env.*
+
+# logs and browser artifacts
+*.log
+*.json.tmp
+snapshots/
+screenshots/
+*.png
+!joypost-shipping-request/references/notices/*.png
+*.jpg
+*.jpeg
+*.webp
+
+# tooling caches
+node_modules/
+.omo/
+.opencode/
